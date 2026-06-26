@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "Flutter Developer",
+    "skills": ["Flutter", "Dart", "Firebase"],
+    "availability": true,
+    "projectId": 101
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "role": "Backend Developer",
+    "skills": ["C#", ".NET", "SQL"],
+    "availability": false,
+    "projectId": null
+  }
+]

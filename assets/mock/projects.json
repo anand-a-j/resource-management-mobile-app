@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Hospital Management System",
+    "description": "Manage patients, appointments, doctors, and medical records."
+  },
+  {
+    "id": 2,
+    "name": "Inventory Management",
+    "description": "Track stock levels, suppliers, warehouses, and purchase orders."
+  },
+  {
+    "id": 3,
+    "name": "School ERP",
+    "description": "Manage students, teachers, attendance, exams, and fees."
+  },
+  {
+    "id": 4,
+    "name": "Construction Project",
+    "description": "Monitor construction progress, budgets, tasks, and resources."
+  },
+  {
+    "id": 5,
+    "name": "Smart City Initiative",
+    "description": "Coordinate public infrastructure, transportation, and utilities."
+  },
+  {
+    "id": 6,
+    "name": "Renewable Energy Plant",
+    "description": "Monitor solar and wind energy production and maintenance."
+  },
+  {
+    "id": 7,
+    "name": "Agriculture Monitoring",
+    "description": "Track crop health, irrigation schedules, and farm equipment."
+  },
+  {
+    "id": 8,
+    "name": "IT Infrastructure Upgrade",
+    "description": "Upgrade servers, networking devices, and cloud infrastructure."
+  },
+  {
+    "id": 9,
+    "name": "Road Expansion Project",
+    "description": "Manage road construction timelines, contractors, and equipment."
+  },
+  {
+    "id": 10,
+    "name": "Disaster Relief Program",
+    "description": "Coordinate emergency resources, volunteers, and relief supplies."
+  }
+]
